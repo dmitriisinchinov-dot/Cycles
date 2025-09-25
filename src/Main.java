@@ -49,8 +49,7 @@ public class Main {
         }
         //Task 10
         System.out.println("Task 10");
-        int number = 3;
-        for (; number > 1; number = number * 2) {
+        for (int number = 1; number <= 20; number = number * 2) {
             System.out.println(number);
         }
     }
