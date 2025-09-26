@@ -49,9 +49,9 @@ public class Main {
         }
         //Task 10
         System.out.println("Task 10");
-        int number = 2;
+        int number = 5;
         for (int j = 1; j <= 10; j++) {
-            System.out.println(number + "*" + j + "=" + number * j);
+            System.out.println(number + " * " + j + " = " + number * j);
         }
     }
 }
